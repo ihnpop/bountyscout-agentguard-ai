@@ -4,6 +4,10 @@
 
 Designed with **Clean Layered Architecture** (`domain` / `infrastructure` / `services` / `interfaces`) and a **Cybersecurity & Developer HUD** interface featuring Dark/Light themes, live risk distribution charts, and native Model Context Protocol (MCP) tooling.
 
+[![Watch BountyScout & AgentGuard AI Demo](docs/cover.png)](https://youtu.be/k7a03DMjMnY)
+
+> **Live Video Walkthrough (1080p):** [https://youtu.be/k7a03DMjMnY](https://youtu.be/k7a03DMjMnY)
+
 ---
 
 ## Core Capabilities
