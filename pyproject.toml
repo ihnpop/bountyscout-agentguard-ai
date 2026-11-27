@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bountyscout-agentguard-ai"
+version = "2.0.0"
+description = "MCP-Native Open-Source Bounty Radar, AI Honeypot Shield & Multi-Agent Issue Architect"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+agentguard-web = "agentguard.interfaces.http_server:run_http_server"
+agentguard-mcp = "agentguard.interfaces.mcp_server:run_stdio_server"
+
+[tool.setuptools.packages.find]
+where = ["src"]

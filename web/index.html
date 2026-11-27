@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BountyScout &amp; AgentGuard AI — Autonomous Open-Source Intelligence &amp; Honeypot Shield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles/main.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="nav-shell">
+    <header class="floating-nav" role="banner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <h1>BountyScout &amp; AgentGuard AI</h1>
+          <p class="mono-sub">MCP-Native Bounty Radar &amp; Honeypot Shield v2.0</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Primary sections">
+        <button id="btn-tab-radar" class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-radar" data-tab="radar">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          <span>Bounty Radar</span>
+        </button>
+        <button id="btn-tab-architect" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-architect" data-tab="architect">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <span>Issue Architect</span>
+        </button>
+        <button id="btn-tab-competitions" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-competitions" data-tab="competitions">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+          <span>Prize Hackathons</span>
+        </button>
+        <button id="btn-tab-mcp" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-mcp" data-tab="mcp">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <span>MCP Console</span>
+        </button>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="status-pill" id="rate-pill" title="GitHub API Rate Limit Remaining">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="mono-text" id="rate-label">API Live</span>
+        </span>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle Light and Dark Mode" title="Toggle theme">
+          <svg id="theme-icon-sun" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg id="theme-icon-moon" class="icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <main id="main-content" class="container">
+    <!-- TAB 1: BOUNTY RADAR & HONEYPOT SHIELD -->
+    <section id="tab-radar" class="tab-section active" role="tabpanel" aria-labelledby="btn-tab-radar">
+      <div class="section-header">
+        <div>
+          <h2>Live GitHub Bounty Radar &amp; Honeypot Shield</h2>
+          <p class="section-desc">Real-time heuristic filtering protecting autonomous coding agents from bot-trap repositories and Sybil swarms.</p>
+        </div>
+        <button id="btn-scan" class="btn btn-primary" type="button">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+          <span id="btn-scan-label">Scan Live GitHub</span>
+        </button>
+      </div>
+
+      <div class="kpi-grid" aria-label="Scan telemetry summary">
+        <article class="kpi-card">
+          <div class="kpi-head">
+            <span class="kpi-label">Issues Audited</span>
+            <svg class="icon kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+          </div>
+          <div class="kpi-value mono-text" id="stat-total">--</div>
+          <p class="kpi-sub">Cached 120s TTL via GitHub API</p>
+        </article>
+        <article class="kpi-card kpi-safe">
+          <div class="kpi-head">
+            <span class="kpi-label">Verified Safe</span>
+            <svg class="icon kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div class="kpi-value mono-text" id="stat-safe">--</div>
+          <p class="kpi-sub">Low competition, actionable scope</p>
+        </article>
+        <article class="kpi-card kpi-trap">
+          <div class="kpi-head">
+            <span class="kpi-label">Honeypots Blocked</span>
+            <svg class="icon kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <div class="kpi-value mono-text" id="stat-traps">--</div>
+          <p class="kpi-sub">Bot-trap &amp; Sybil bait signatures</p>
+        </article>
+        <article class="kpi-card kpi-accent">
+          <div class="kpi-head">
+            <span class="kpi-label">Filtered Bounty Pool</span>
+            <svg class="icon kpi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div class="kpi-value mono-text" id="stat-usd">$--</div>
+          <p class="kpi-sub">Excluding flagged honeypots</p>
+        </article>
+      </div>
+
+      <!-- Visual Risk Distribution Bar Chart -->
+      <div class="chart-card" aria-label="Issue safety distribution chart">
+        <div class="chart-header">
+          <span class="chart-title">Threat &amp; Viability Distribution</span>
+          <div class="chart-legend" id="chart-legend">
+            <span class="legend-item"><i class="dot dot-safe"></i>Verified Safe</span>
+            <span class="legend-item"><i class="dot dot-warn"></i>High Competition / Verify</span>
+            <span class="legend-item"><i class="dot dot-trap"></i>Honeypot Blocked</span>
+          </div>
+        </div>
+        <div class="dist-bar" id="dist-bar" role="img" aria-label="Distribution of safe, competing, and honeypot issues">
+          <div class="dist-seg seg-safe" id="seg-safe" style="width: 33%"></div>
+          <div class="dist-seg seg-warn" id="seg-warn" style="width: 34%"></div>
+          <div class="dist-seg seg-trap" id="seg-trap" style="width: 33%"></div>
+        </div>
+      </div>
+
+      <!-- Filter & Search Controls -->
+      <div class="toolbar">
+        <div class="control-group">
+          <label for="lang-select" class="field-label">Language</label>
+          <select id="lang-select" class="input-field">
+            <option value="all">All Languages</option>
+            <option value="python">Python</option>
+            <option value="typescript">TypeScript</option>
+            <option value="javascript">JavaScript</option>
+            <option value="go">Go</option>
+            <option value="rust">Rust</option>
+          </select>
+        </div>
+
+        <div class="control-group control-grow">
+          <label for="search-input" class="field-label">Filter results</label>
+          <input id="search-input" type="search" class="input-field" placeholder="Search by repo, title, or risk flag..." />
+        </div>
+
+        <div class="pill-group" role="group" aria-label="Filter by verdict">
+          <button type="button" class="filter-pill active" data-verdict="ALL">All</button>
+          <button type="button" class="filter-pill" data-verdict="VERIFIED_SAFE">Safe Only</button>
+          <button type="button" class="filter-pill" data-verdict="HIGH_COMPETITION">High Comp</button>
+          <button type="button" class="filter-pill" data-verdict="BOT_TRAP_HONEYPOT">Traps</button>
+        </div>
+      </div>
+
+      <div id="issues-container" class="issues-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- TAB 2: MULTI-AGENT ISSUE ARCHITECT -->
+    <section id="tab-architect" class="tab-section" role="tabpanel" aria-labelledby="btn-tab-architect">
+      <div class="section-header">
+        <div>
+          <h2>Multi-Agent Issue Architect (Planner &rarr; Coder &rarr; Verifier)</h2>
+          <p class="section-desc">Inspect repository legitimacy, Algora escrow status, competing PR claims, and generate a surgical fix blueprint.</p>
+        </div>
+      </div>
+
+      <form id="audit-form" class="toolbar">
+        <div class="control-group control-grow">
+          <label for="audit-url-input" class="field-label">GitHub Issue URL</label>
+          <input
+            id="audit-url-input"
+            type="url"
+            class="input-field mono-text"
+            required
+            placeholder="https://github.com/owner/repo/issues/123"
+            value="https://github.com/documenso/documenso/issues/3453"
+          />
+        </div>
+        <button id="btn-audit" class="btn btn-primary" type="submit">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span id="btn-audit-label">Run Deep-Dive Audit</span>
+        </button>
+      </form>
+
+      <div id="audit-result" aria-live="polite">
+        <div class="empty-state">
+          <p>Paste any GitHub Issue URL above or select <strong>Analyze &amp; Solve</strong> from the Bounty Radar tab to generate a multi-agent execution plan.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ACTIVE AI PRIZE COMPETITIONS -->
+    <section id="tab-competitions" class="tab-section" role="tabpanel" aria-labelledby="btn-tab-competitions">
+      <div class="section-header">
+        <div>
+          <h2>Active AI Agent &amp; MCP Prize Competitions</h2>
+          <p class="section-desc">Curated high-value hackathons and Kaggle benchmarks matched directly to this codebase.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Competition &amp; Track</th>
+              <th scope="col">Platform</th>
+              <th scope="col">Prize Pool</th>
+              <th scope="col">Deadline</th>
+              <th scope="col">Fit Score</th>
+              <th scope="col">Submission Action</th>
+            </tr>
+          </thead>
+          <tbody id="comp-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 4: MCP SERVER CONSOLE -->
+    <section id="tab-mcp" class="tab-section" role="tabpanel" aria-labelledby="btn-tab-mcp">
+      <div class="section-header">
+        <div>
+          <h2>Model Context Protocol (MCP) Live Server Console</h2>
+          <p class="section-desc">Connect BountyScout &amp; AgentGuard directly to Antigravity, Kiro, Claude Desktop, or Cursor via stdio JSON-RPC 2.0.</p>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-head">
+          <h3>IDE Configuration Snippet (<code>mcp_config.json</code>)</h3>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-mcp">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy JSON</span>
+          </button>
+        </div>
+        <pre id="mcp-config-box" class="code-block">{
+  "mcpServers": {
+    "bountyscout-agentguard": {
+      "command": "python",
+      "args": ["c:/Users/P0P/Documents/hihi/scripts/run_mcp.py"]
+    }
+  }
+}</pre>
+
+        <div class="mcp-controls">
+          <button type="button" class="btn btn-primary" id="btn-test-mcp-init">Test `initialize`</button>
+          <button type="button" class="btn btn-secondary" id="btn-test-mcp-list">Test `tools/list`</button>
+        </div>
+        <pre id="mcp-rpc-output" class="code-block">Select an MCP JSON-RPC method above to inspect the live response from scripts/run_mcp.py...</pre>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/app.js" defer></script>
+</body>
+</html>
